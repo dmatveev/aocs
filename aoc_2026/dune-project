@@ -1,0 +1,7 @@
+(lang dune 3.7)
+
+(package
+ (name aoc_2026)
+ (depends ocaml dune))
+  
+       
