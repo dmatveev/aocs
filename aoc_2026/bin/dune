@@ -3,3 +3,17 @@
 
 (executable (public_name 26dec02) (name dec02))
 (executable (public_name 26dec02p2) (name dec02p2))
+
+(executable
+ (public_name 26dec03)
+ (name dec03)
+ (modules dec03)
+ (libraries landmarks)
+ (preprocess (pps landmarks-ppx --auto)))
+
+(executable
+ (public_name 26dec03v2)
+ (name dec03v2)
+ (modules dec03v2)
+ (libraries landmarks)
+ (preprocess (pps landmarks-ppx --auto)))
