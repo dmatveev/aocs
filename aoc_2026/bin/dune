@@ -17,3 +17,5 @@
  (modules dec03v2)
  (libraries landmarks)
  (preprocess (pps landmarks-ppx --auto)))
+
+(executable (public_name 26dec03p2) (name dec03p2))
