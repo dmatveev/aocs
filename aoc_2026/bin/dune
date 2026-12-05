@@ -19,3 +19,5 @@
  (preprocess (pps landmarks-ppx --auto)))
 
 (executable (public_name 26dec03p2) (name dec03p2))
+
+(executable (public_name 26dec04) (name dec04))
