@@ -30,3 +30,6 @@
  (modules dec04p2)
  (libraries landmarks)
  (preprocess (pps landmarks-ppx --auto)))
+
+(executable (public_name 26dec05) (name dec05))
+(executable (public_name 26dec05p2) (name dec05p2))
