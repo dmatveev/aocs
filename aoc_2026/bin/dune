@@ -36,3 +36,4 @@
 (executable (public_name 26dec05p2) (name dec05p2))
 
 (executable (public_name 26dec06) (name dec06))
+(executable (public_name 26dec06p2) (name dec06p2))
